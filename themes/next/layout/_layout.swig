@@ -9,7 +9,7 @@
   {{ partial('_partials/head/head.swig', {}, {cache: theme.cache.enable}) }}
   {% include '_partials/head/head-unique.swig' %}
   <title>{% block title %}{% endblock %}</title>
-  <link rel="stylesheet" href="/css/editorial.css?v=2">
+  <link rel="stylesheet" href="/css/editorial.css?v=3">
   <script>try{var t=localStorage.getItem('blog-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head>
 <body itemscope itemtype="https://schema.org/WebPage" class="editorial-site">
@@ -31,7 +31,7 @@
   <footer class="editorial-footer">
     <a class="footer-wordmark" href="/">Xujiang Tang</a>
     <div class="footer-links"><a href="/about/">关于</a><a href="/math-resources/">数学资料</a><a href="/math-qual-exams/">博资考资料</a><a href="/archives/">归档</a><a href="https://github.com/TXJ2006">GitHub</a><a href="/atom.xml">RSS</a></div>
-    <p>数学、理论机器学习与人工智能。</p><p class="copyright">© {{ date(Date.now(), 'YYYY') }} Xujiang Tang</p>
+    {% if page.layout != 'home' %}<p>数学、理论机器学习与人工智能。</p>{% endif %}<p class="copyright">© {{ date(Date.now(), 'YYYY') }} Xujiang Tang</p>
     {% block footer %}{% endblock %}
   </footer>
 </div>
