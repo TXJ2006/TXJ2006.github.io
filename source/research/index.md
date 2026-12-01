@@ -1,62 +1,31 @@
 ---
 title: "Research"
 layout: page
+lang: en
 permalink: /research/
-summary: "Research in algebraic topology, efficient AI reasoning, learning theory, and formalized mathematics"
+summary: "Algebraic topology, integral homology, monodromy, and formal proof in Lean"
 draft: false
 comments: false
 ---
 
-I believe **mathematics can open broader frontiers for machine learning and artificial intelligence**, extending their foundations beyond the calculus-centered framework that has shaped modern AI. My work connects **algebraic topology and formalized mathematics** with **efficient AI reasoning, bandit algorithms, reinforcement learning, machine-learning theory, and algorithm design**.
+My research is in algebraic topology. I am interested in what integral homology records about a space and how that information changes under a symmetry.
 
-## Mathematics and Mathematical Modeling
+## Configuration spaces and torsion
 
-### Analysis, Differential Equations, and Formalized Mathematics
+A configuration space records how several points can move without colliding. I study torsion in its integral homology. A torsion class is nonzero, yet some positive multiple of it vanishes. Passing to rational coefficients loses these classes.
 
-- Core coursework includes Mathematical Modeling (96), Ordinary Differential Equations (89), Complex Analysis (90), Real Analysis (95), Functional Analysis (99), and Abstract Algebra (98).
-- Current participant in the [2026 AI4Math Summer School](https://ai4mathematics.github.io/2026zju/) on Lean formalized mathematics at Zhejiang University.
-- Interested in connecting rigorous analysis and formal proof with dynamical systems, optimization, and learning theory.
+## Mapping tori and monodromy
 
-## Theoretical Machine Learning
+Gluing the ends of a cylinder by a self-map produces a mapping torus. I study how the monodromy acts on the homology of the fiber and how the Wang exact sequence expresses obstructions in terms of that action.
 
-### Online Learning and Multi-Armed Bandits
+## SL₂(ℤ)-equivariant homology
 
-**Research Assistant, HKUST(GZ) · Prof. Tianyuan Jin · 2026-2027**
+When SL₂(ℤ) acts on a space, I am interested in homological invariants that retain information about the action. Equivariant homology lets me ask how the topology of the space interacts with its symmetries.
 
-- Studying regret minimization, best-arm identification, exploration-exploitation tradeoffs, and adaptive decision-making.
-- Building a structured command of concentration inequalities, martingales, KL divergence, exponential families, and change-of-measure lower bounds.
-- Maintaining a structured online research library that connects foundational probability to modern bandit analysis.
+## Bockstein operations
 
-### Reinforcement Learning and Resource-Efficient Learning
+I study the connecting maps that arise from short exact sequences of coefficients. In particular, Bockstein operations help relate calculations modulo a prime to torsion in integral homology.
 
-- Interested in sample-efficient reinforcement learning and learning under limited feedback, memory, communication, or computation.
-- Exploring how theoretical guarantees can guide algorithms that remain effective under practical resource constraints.
-- Interested in connections between sequential decisions and cost-aware selection or orchestration of large-language-model systems.
+## Computation and formal proof
 
-### Optimization and Implicit Differentiation
-
-**Independent research · 2025 - present**
-
-- Investigating hypergradient computation beyond the classical invertible-Hessian assumption using differentiable lower-level solution manifolds.
-- Developing a curvature-filter framework based on projection operators and singular behavior near focal sets, with applicability across multiple classes of AI models.
-- Submitted to the *Journal of Machine Learning Research* (Theory and Methods).
-
-## Supporting Applied Research
-
-### Probability, Statistics, and Stochastic Modeling
-
-- Experience with stochastic simulation, Bayesian inference, Markov Chain Monte Carlo, rough-volatility models, and quantitative decision problems.
-- Coursework and independent study in probability, mathematical statistics, numerical computation, and optimization.
-
-### Machine-Learning Implementation
-
-**Peking University Open-Source LLM Group · Jun. - Aug. 2024**
-
-- Contributed to large-language-model deployment and retrieval-augmented generation.
-- Implemented retrieval and knowledge-integration modules, providing experience with Python-based ML systems and experimental workflows.
-
-My projects in Koopman operator learning, neural dynamics, spatial transcriptomics, and deep hedging developed practical skills in mathematical modeling, numerical experiments, high-dimensional data processing, and evaluation. The Koopman predictive-control manuscript on memristive neural dynamics was published in *Biological Cybernetics* in 2026, and the spectral-network study of seizure-like synchronization has been accepted by *Cognitive Neurodynamics*.
-
-## Related Pages
-
-[Research blog](/) · [Publications](/publications/) · [Curriculum vitae](/cv/)
+I use examples to explore homology calculations and am interested in formalizing their proofs in Lean. At the chain level, that means specifying the boundary maps and checking the identities that allow a calculation to pass to homology.

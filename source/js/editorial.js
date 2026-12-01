@@ -2,7 +2,7 @@
   'use strict';
   const root = document.documentElement;
   const themeButton = document.querySelector('.theme-toggle');
-  function themeLabel() { themeButton.textContent = root.dataset.theme === 'dark' ? '浅色' : '深色'; themeButton.setAttribute('aria-label', root.dataset.theme === 'dark' ? '切换为浅色模式' : '切换为深色模式'); }
+  function themeLabel() { themeButton.textContent = root.dataset.theme === 'dark' ? 'Light' : 'Dark'; themeButton.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'); }
   themeLabel();
   themeButton.addEventListener('click', () => {root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; try {localStorage.setItem('blog-theme',root.dataset.theme);} catch (_) {} themeLabel();});
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {try {if (localStorage.getItem('blog-theme')) return;} catch (_) {} root.dataset.theme = e.matches ? 'dark' : 'light'; themeLabel();});
@@ -26,13 +26,13 @@
   document.querySelector('.site-search-form').addEventListener('submit',e=>e.preventDefault());
   input.addEventListener('input',async()=>{
     const seq=++searchSequence;const query=input.value.trim().toLowerCase();results.replaceChildren();
-    if(!query){status.textContent='输入关键词搜索本站内容。';return;}
-    status.textContent='正在搜索…';
+    if(!query){status.textContent='Enter a search term.';return;}
+    status.textContent='Searching…';
     try {const data=await loadIndex();if(seq!==searchSequence)return;
       const words=query.split(/\s+/);const matches=data.filter(p=>words.every(w=>(p.title+' '+p.content).toLowerCase().includes(w))).sort((a,b)=>Number(b.title.toLowerCase().includes(query))-Number(a.title.toLowerCase().includes(query)));
-      status.textContent=matches.length ? '找到 '+matches.length+' 条结果。' : '没有找到匹配内容，请换一个关键词。';
+      status.textContent=matches.length ? matches.length + (matches.length === 1 ? ' result.' : ' results.') : 'No results found.';
       for(const p of matches.slice(0,30)){const item=document.createElement('article');const a=document.createElement('a');a.href=p.url;a.textContent=p.title;const meta=document.createElement('p');meta.textContent=p.category;item.append(a,meta);results.append(item);}
-    } catch(_){if(seq===searchSequence) status.textContent='搜索暂时无法加载，请检查网络后重新输入关键词。';}
+    } catch(_){if(seq===searchSequence) status.textContent='Search is unavailable. Please try again.';}
   });
   const tocDetails=document.querySelector('.reading-toc details');
   if(tocDetails && matchMedia('(max-width: 1000px)').matches) tocDetails.open=false;

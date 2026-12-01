@@ -1,6 +1,7 @@
 ---
 title: "Publications"
 layout: page
+lang: en
 permalink: /publications/
 summary: "Published and accepted research"
 draft: false
@@ -9,7 +10,7 @@ comments: false
 
 ## Published and Accepted
 
-### 本科生阶段工作
+### Undergraduate Research
 
 1. Q. Li and **X. Tang**. "Robust Optimal Reinsurance and Investment with Inflation Risk: A Game-Theoretic Approach and Explicit Solutions." *AIMS Mathematics*, 11(3), 7330–7352, 2026. [DOI: 10.3934/math.2026302](https://doi.org/10.3934/math.2026302)
 

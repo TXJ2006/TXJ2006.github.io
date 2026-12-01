@@ -1,5 +1,6 @@
 ---
-title: Xujiang Tang 唐煦江
+title: Xujiang Tang
+lang: en
 layout: home
 comments: false
 ---
