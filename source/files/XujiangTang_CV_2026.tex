@@ -1,153 +1,64 @@
-% !TeX program = xelatex
-\documentclass[9pt,letterpaper]{extarticle}
-
-\usepackage[margin=0.55in]{geometry}
-\usepackage{fontspec}
-\usepackage{xcolor}
-\usepackage{hyperref}
-\usepackage{enumitem}
-\usepackage{tabularx}
-\usepackage{array}
-\usepackage{titlesec}
-\usepackage{microtype}
-\usepackage{ragged2e}
-\usepackage{needspace}
-\usepackage{lastpage}
-\usepackage{fancyhdr}
-
-\setmainfont{Noto Serif}
-\setsansfont{Noto Sans}
-\newfontfamily\chinesefont{Noto Serif CJK SC}
-
-\definecolor{accent}{HTML}{243B63}
-\definecolor{textgray}{HTML}{333333}
-\definecolor{muted}{HTML}{666666}
-\definecolor{rulegray}{HTML}{D6DCE8}
-
-\hypersetup{
-  colorlinks=true,
-  urlcolor=accent,
-  linkcolor=accent
-}
-
-\pagestyle{fancy}
-\fancyhf{}
-\renewcommand{\headrulewidth}{0pt}
-\cfoot{\sffamily\footnotesize\color{muted}Xujiang Tang - Curriculum Vitae - Page \thepage\ of \pageref*{LastPage}}
-
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=21mm,top=18mm,bottom=19mm]{geometry}
+\usepackage{fontspec,xcolor,fancyhdr,hyperref}
+\setmainfont{Palatino}
+\setsansfont{Helvetica Neue}
+\definecolor{forest}{HTML}{25544D}
+\hypersetup{colorlinks=true,urlcolor=forest,pdftitle={Xujiang Tang | Academic CV},pdfauthor={Xujiang Tang}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\renewcommand{\arraystretch}{1.08}
-\setlist[itemize]{leftmargin=1.05em, topsep=1pt, itemsep=0.6pt, parsep=0pt}
-\setlist[enumerate]{leftmargin=1.25em, topsep=1pt, itemsep=1.1pt, parsep=0pt}
-\linespread{0.98}
-
-\titleformat{\section}
-  {\Needspace{5\baselineskip}\sffamily\large\bfseries\color{accent}}
-  {}{0pt}{}[\vspace{-0.55em}\color{rulegray}\titlerule]
-\titlespacing*{\section}{0pt}{0.62em}{0.35em}
-
-\newcommand{\name}[1]{\begin{center}{\fontsize{23}{26}\selectfont\bfseries\color{accent}#1}\end{center}}
-\newcommand{\tagline}[1]{\begin{center}{\sffamily\small\color{textgray}#1}\end{center}\vspace{-0.25em}}
-\newcommand{\contact}[1]{\begin{center}{\small\color{muted}#1}\end{center}}
-
-\newcolumntype{L}{>{\RaggedLeft\arraybackslash\color{muted}\sffamily\footnotesize}p{0.18\linewidth}}
-\newcolumntype{R}{>{\RaggedRight\arraybackslash}p{0.77\linewidth}}
-\newcommand{\entry}[4]{%
-  \begin{tabularx}{\linewidth}{@{}L@{\hspace{0.035\linewidth}}R@{}}
-  #1 & {\bfseries #2}\hfill {\sffamily\footnotesize\color{muted}#3}\\[-0.15em]
-     & #4
-  \end{tabularx}\vspace{0.18em}
-}
-\newcommand{\paper}[2]{\item #1. ``#2.''}
-\newcommand{\skill}[2]{\textbf{#1:} #2\par\vspace{0.05em}}
-
+\raggedright
+\linespread{1.08}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\sffamily Xujiang Tang \enspace / \enspace Academic CV}
+\fancyfoot[R]{\footnotesize\sffamily December 2026 \enspace / \enspace \thepage}
+\newcommand{\sectionline}[1]{\par\vspace{12pt}{\large\bfseries\color{forest}#1}\par\vspace{2pt}{\color{forest}\hrule}\vspace{7pt}}
+\newcommand{\entry}[2]{\par\noindent\textbf{#1}\hfill{\small\sffamily #2}\par}
+\newcommand{\pub}[3]{\par\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{\small\sffamily\color{forest}#1}#2\par\nobreak\hspace*{2em}{\small #3}\par\vspace{6pt}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{DOI: \nolinkurl{#1}}}
 \begin{document}
-
-\name{Xujiang Tang {\chinesefont 唐煦江}}
-\tagline{Theoretical Mathematics Researcher \; | \; Machine Learning Theory Enthusiast}
-\tagline{Undergraduate Student in Mathematics and Applied Mathematics, Yangtze University \; | \; Visiting Student, Great Bay University}
-\contact{\href{mailto:txj_262538@163.com}{txj\_262538@163.com} \;\textbar\; \href{https://txj2006.github.io}{txj2006.github.io} \;\textbar\; \href{https://github.com/TXJ2006}{GitHub} \;\textbar\; \href{https://orcid.org/0009-0008-1127-6420}{ORCID} \;\textbar\; \href{https://www.linkedin.com/in/\%E7\%85\%A6\%E6\%B1\%9F-\%E5\%94\%90-7a1513392}{LinkedIn}}
-\vspace{0.45em}
-\color{rulegray}\hrule height 0.9pt\color{textgray}
-\vspace{0.55em}
-
-\section{Research Interests}
-\begin{itemize}
-  \item \textbf{Algebraic topology and equivariant homotopy theory:} fixed point methods, geometric fixed point tomography, Bökstedt periodicity, and stable homotopy-theoretic structures.
-  \item \textbf{Finite group theory:} Quillen's p-subgroup conjecture, subgroup complexes, centralizer structures, and FRUL-WOS sphere methods.
-  \item \textbf{Formal proof:} Lean, Mathlib, and the formalization of advanced mathematics in algebra and topology.
-  \item \textbf{Machine learning theory:} generalization, learnability, out-of-distribution prediction, and Koopman/operator-theoretic methods for long-sequence data.
-\end{itemize}
-
-\section{Education}
-\entry{Expected Jun. 2027}{Yangtze University College of Arts and Sciences}{Jingzhou, China}{B.Sc. in Mathematics and Applied Mathematics. Coursework: mathematical analysis, linear algebra, probability and statistics, differential equations, computational modeling, optimization, numerical computation, data structures, Python, R, MATLAB. Marks: Optimization Theory 97/100; Numerical Computation Methods 96/100.}
-
-\section{Visiting Position and Training}
-\entry{2025--present}{Visiting Student, Great Bay University}{}{Research in theoretical mathematics and machine learning theory.}
-\entry{2026}{Zhejiang University Lean Formalization Summer School}{}{Formal proof, Lean, Mathlib, and computer-assisted theorem proving.}
-\entry{Winter training}{Neural Networks and Python Implementation}{Grade: A}{Short winter training with Prof. Mark Vogelsberger. Completed the course and received an A grade.}
-
-\section{Research Experience}
-\entry{2025--present}{Finite Group Theory and Quillen's p-Subgroup Conjecture}{}{Centralizer energy, FRUL-WOS spheres, and subgroup-complex methods for Quillen's p-subgroup conjecture.}
-\entry{2025--present}{Algebraic Topology and Equivariant Homotopy Theory}{}{Geometric fixed point tomography and spoke Bökstedt periodicity.}
-\entry{2026--present}{Formal Proof and Lean}{}{Lean formalization, proof engineering, and formalization of advanced mathematical arguments.}
-\entry{2024--present}{Theoretical Machine Learning and Optimization}{}{Learnability, generalization guarantees, out-of-distribution prediction, and optimization-theoretic aspects of learning algorithms.}
-\entry{2023--present}{Stochastic Processes, Dynamical Systems, and Quantitative Finance}{}{Stochastic processes, rough volatility, MCMC simulation, Koopman/operator-theoretic dynamics, and robust financial decision problems.}
-\entry{2023--2025}{Epidemic Prevention and Population Mobility Modeling, Jingzhou}{}{Mathematical modeling and statistical surveys on epidemic prevention and population mobility in Jingzhou.}
-\entry{2025--2026 H1}{Spatial Omics Data Processing}{}{Spatial omics data processing with Dayu Hu, Northeastern University.}
-
+{\fontsize{32}{36}\selectfont\bfseries Xujiang Tang}\par
+\vspace{4pt}{\small\sffamily Jingzhou, China \quad
+\href{mailto:txj_262538@163.com}{txj\_262538@163.com} \quad
+\href{https://txj2006.github.io/}{txj2006.github.io} \quad
+\href{https://orcid.org/0009-0008-1127-6420}{ORCID}}\par
+\vspace{10pt}
+I currently study applied mathematics and plan to pursue research in pure mathematics. I am especially drawn to algebraic topology.
+\sectionline{Education}
+\entry{Yangtze University College of Arts and Sciences}{Sep 2023 -- Jun 2027 (expected)}
+B.Sc. candidate in Mathematics and Applied Mathematics (Teacher Education).\par
+Weighted average 85.36/100 \quad $\cdot$ \quad Weighted GPA 3.53\par
+\vspace{4pt}\textit{Selected coursework (out of 100).} Functional Analysis (99), Modern Algebra (98), Optimization Theory (97), Numerical Computation Methods (96), Real Variable Functions (95), Complex Variables Functions (90).
+\sectionline{Selected research experience}
+\entry{HKUST (Guangzhou)}{Aug 2026 -- present}
+\textit{Research Assistant, supervised by Prof.\ Tianyuan Jin.} Studied combinatorial semi-bandits and reconstructed the regret-bound proof for the CTS\textsuperscript{3} algorithm. Examined how dependence between posterior samples affects the proof.
+\vspace{8pt}
+\entry{Zhejiang University, AI4Math Summer School}{Jul 2026}
+\textit{Team project in Lean.} Helped develop the tactics \texttt{inner\_norm} and \texttt{inner\_bound} for inner-product and norm inequalities in real Hilbert spaces. Applied them to a descent inequality for the Krasnosel'ski\u{\i}--Mann iteration.
+\href{https://txj2006.github.io/files/ZJU_AI4Math_Inner_Product_Norm_Tactic_2026.pdf}{Project slides}.
+\vspace{8pt}
+\entry{Nonlinear dynamics and Koopman operator learning}{Mar 2024 -- present}
+Studied linear representations of nonlinear dynamics in collaboration with Prof.\ Yanbing Jia. Compared forecasting methods on chaotic time series.
+\sectionline{Selected professional experience}
+\entry{Guolian Securities Asset Management}{Jul -- Sep 2025}
+\textit{Data Analysis and Quantitative Modeling Intern.} Used Python and Excel to prepare loan data, analyze static pools, and model cash flows for asset-backed securities.
+\vspace{8pt}
+\entry{Peking University Shenzhen Graduate School}{May -- Dec 2024}
+\textit{Remote research and engineering internship.} Implemented retrieval and knowledge integration for a municipal green-space management application.
 \newpage
-\section*{Research Experience (continued)}
-\entry{2025--2026 H2}{Epilepsy and Long-Sequence Data Research}{}{Epilepsy-related long-sequence modeling in Prof. Huaguang Gu's group, focusing on Koopman operator methods.}
-
-\section{Publications and Manuscripts}
-\textbf{Published and Accepted Papers}
-\begin{enumerate}
-  \paper{Q. Li and \textbf{X. Tang}}{Robust Optimal Reinsurance and Investment with Inflation Risk: A Game-Theoretic Approach and Explicit Solutions} \emph{AIMS Mathematics}, 11(3), 7330--7352, 2026. Published. DOI: \href{https://doi.org/10.3934/math.2026302}{10.3934/math.2026302}.
-  \paper{\textbf{X. Tang et al.}}{Structure-preserving Koopman Predictive Control for Memristive Neural Dynamics: Input-exact and Commutator-defect Lifting} \emph{Biological Cybernetics}. Accepted. \href{https://doi.org/10.21203/rs.3.rs-9200134/v1}{Public preprint}.
-  \paper{\textbf{X. Tang et al.}}{Spectral Network Determinants of Seizure-like Synchronization and Spread in Coupled Hindmarsh-Rose Brain Models} \emph{Cognitive Neurodynamics}. Accepted.
-\end{enumerate}
-
-\textbf{Under Review, Submitted, and Manuscripts}
-\begin{enumerate}
-  \paper{\textbf{X. Tang et al.}}{The Curvature Filter in Bilevel Optimization: Implicit Differentiation Without Nondegeneracy} \emph{Journal of Machine Learning Research}, Theory and Methods. Submitted.
-  \paper{\textbf{X. Tang}, R. Guan, and Z. Wang}{Moment Order in Unsupervised Direction Learning} \emph{Journal of Machine Learning Research}. Submitted.
-  \paper{Y. Fan, \textbf{X. Tang}, and R. Guan}{Deep Hedging under Rough Volatility: A Fractional Kernel Embedding Approach with Optimal Convergence Rate} \emph{Journal of Computational and Applied Mathematics}. Under review.
-  \paper{\textbf{X. Tang et al.}}{Trajectory-Level Out-of-Distribution Success Bounds for Deep Autoregressive Models} Manuscript, 2026.
-\end{enumerate}
-
-\section{Collaborators and Mentors}
-\begin{itemize}
-  \item \href{https://engineering.jhu.edu/faculty/william-redman/}{William Redman}, Johns Hopkins University.
-  \item \href{https://qiaoziyue.com/}{Ziyue Qiao}, Great Bay University.
-\end{itemize}
-
-\section{Software Copyrights}
-\begin{itemize}
-  \item Software copyright in financial systems.
-  \item Software copyright in unmanned swarm systems.
-\end{itemize}
-
-\section{Honors, Competitions, and Activities}
-\begin{itemize}
-  \item Kaggle Silver Medal, Jigsaw Toxic Comment Classification Challenge.
-  \item Regional Gold Medal, WorldQuant International Quant Championship.
-  \item Third Prize, UCAS Graduate AI Forum.
-  \item Mathematical Modeling Competition, Hua Zhong Cup.
-  \item National College Students Statistical Modeling Competition.
-  \item Multiple national second prizes in mathematical modeling competitions.
-  \item Reviewer, ICLR 2026 Workshop.
-\end{itemize}
-
-\section{Professional Experience}
-\entry{Jun.--Aug. 2024}{Peking University - Open-Source LLM Group}{}{Contributed to LLM deployment and retrieval-augmented generation systems.}
-\entry{Jul.--Sep. 2024}{Deloitte}{}{Professional experience in consulting workflows, teamwork, and communication.}
-\entry{Jul.--Sep. 2024}{Guolian Securities}{}{Applied statistical methods to securities research and quantitative workflows.}
-
-\section{Skills}
-\skill{Mathematics}{algebraic topology, finite group theory, homotopy theory, representation theory, optimization, numerical analysis, stochastic processes, differential equations, causal inference, statistical modeling.}
-\skill{Formal proof and programming}{Lean, Mathlib, Python, PyTorch, NumPy, Pandas, MATLAB, R, C++, LaTeX, Git/GitHub, Linux.}
-\skill{Languages}{Mandarin Chinese, English.}
-
+{\fontsize{23}{28}\selectfont\bfseries Undergraduate research}\par
+\sectionline{Publications}
+\pub{01}{\textbf{Adaptive Evidence Control for Fixed-Hop GraphRAG}. Z. Wang, \textbf{X. Tang}, and Y. Zhao.}{Accepted at AAAI 2027. \href{https://txj2006.github.io/files/papers/adaptive-evidence-control-for-fixed-hop-graphrag.pdf}{Submission PDF}.}
+\pub{02}{Spectral Network Determinants of Seizure-like Synchronization and Spread in Coupled Hindmarsh--Rose Brain Models. Q. Li and \textbf{X. Tang}.}{\textit{Cognitive Neurodynamics}, vol.\ 20, 2026. \doi{10.1007/s11571-026-10533-0}}
+\pub{03}{Structure-Preserving Koopman Predictive Control for Memristive Neural Dynamics: Input-Exact and Commutator-Defect Lifting. \textbf{X. Tang} and Q. Li.}{\textit{Biological Cybernetics}, vol.\ 120, 2026. \doi{10.1007/s00422-026-01054-4}}
+\pub{04}{Robust Optimal Reinsurance and Investment with Inflation Risk: A Game-Theoretic Approach and Explicit Solutions. Q. Li and \textbf{X. Tang}.}{\textit{AIMS Mathematics}, 11(3), 7330--7352, 2026. \doi{10.3934/math.2026302}}
+\pub{05}{HKGEduRec: A Knowledge Graph-Enhanced Dynamic Hybrid Framework for Educational Recommendation with Cold-Start Mitigation. Q. Li and \textbf{X. Tang}.}{\textit{ICMEIM 2025}, pp.\ 1--5. \doi{10.1109/ICMEIM66684.2025.11307032}}
+\pub{06}{Logical Gene Encoding: A Bio-Inspired Approach for Energy-Efficient Automated Reasoning. \textbf{X. Tang} and Q. Li.}{\textit{IEIT 2025}, pp.\ 830--844. \doi{10.2991/978-94-6463-803-5_81}}
+\sectionline{Selected honors}
+\textbf{Silver Medal}, Kaggle Jigsaw -- Agile Community Rules Classification. Ranked 118th of 2,437 teams (2025).\par\vspace{4pt}
+\textbf{Second Prize}, 10th Shu Wei Cup Undergraduate Mathematical Modeling Challenge (2025).\par\vspace{4pt}
+\textbf{Third Prize}, 17th Hua Zhong Cup Undergraduate Mathematical Modeling Contest (2025).\par\vspace{4pt}
+\textbf{Gold Level}, WorldQuant Challenge.
+\sectionline{Tools}
+Lean, Python, NumPy, PyTorch, MATLAB, R, Git, and \LaTeX.
 \end{document}

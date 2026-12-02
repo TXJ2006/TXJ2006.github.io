@@ -18,7 +18,7 @@ comments: false
 
 3. **X. Tang** and Q. Li. "Logical Gene Encoding: A Bio-Inspired Approach for Energy-Efficient Automated Reasoning." *Proceedings of the 5th International Conference on Internet, Education and Information Technology (IEIT 2025)*, pp. 830–844, 2025. [DOI: 10.2991/978-94-6463-803-5_81](https://doi.org/10.2991/978-94-6463-803-5_81)
 
-4. **X. Tang** and Q. Li. "Spectral Network Determinants of Seizure-like Synchronization and Spread in Coupled Hindmarsh–Rose Brain Models." **Accepted** for publication in *Cognitive Neurodynamics*.
+4. Q. Li and **X. Tang**. "Spectral Network Determinants of Seizure-like Synchronization and Spread in Coupled Hindmarsh–Rose Brain Models." *Cognitive Neurodynamics*, vol. 20, 2026. [DOI: 10.1007/s11571-026-10533-0](https://doi.org/10.1007/s11571-026-10533-0)
 
 5. **X. Tang** and Q. Li. "Structure-Preserving Koopman Predictive Control for Memristive Neural Dynamics: Input-Exact and Commutator-Defect Lifting." *Biological Cybernetics*, 2026. [DOI: 10.1007/s00422-026-01054-4](https://doi.org/10.1007/s00422-026-01054-4)
 
