@@ -22,6 +22,8 @@ comments: false
 
 5. **X. Tang** and Q. Li. "Structure-Preserving Koopman Predictive Control for Memristive Neural Dynamics: Input-Exact and Commutator-Defect Lifting." *Biological Cybernetics*, 2026. [DOI: 10.1007/s00422-026-01054-4](https://doi.org/10.1007/s00422-026-01054-4)
 
+6. Z. Wang, **X. Tang**, and Y. Zhao. "Adaptive Evidence Control for Fixed-Hop GraphRAG." **Accepted** at *AAAI 2027*. [Submission PDF](/files/papers/adaptive-evidence-control-for-fixed-hop-graphrag.pdf)
+
 ## Related Pages
 
 [Research overview](/research/) · [Curriculum vitae](/cv/)
