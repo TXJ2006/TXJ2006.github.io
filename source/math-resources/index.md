@@ -338,6 +338,11 @@ comments: false
 - **版本信息：** 579 页
 - **内容概述：** 经典代数拓扑教材，从同伦、CW 复形和基本群进入同调、上同调及其计算和应用。
 
+### [《代数拓扑》中文译本](/files/math-resources/hatcher-algebraic-topology-zh.pdf)
+- **原著作者：** Allen Hatcher
+- **版本信息：** 2026 年 7 月，ElegantBook 11pt 版，共 609 页
+- **收录内容：** 第 0 至 4 章及附加专题。
+
 ### [Metric and Topological Spaces](/files/math-resources/archive-2026-11-08-34.pdf)
 - **作者：** T. W. Körner
 - **版本信息：** Cambridge 课程讲义，2021 年 12 月版；92 页
