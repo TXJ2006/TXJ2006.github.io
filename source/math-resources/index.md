@@ -90,6 +90,11 @@ comments: false
 
 ## 复分析与共形几何
 
+### [计算共形几何（理论篇）](/files/math-resources/gu-yau-computational-conformal-geometry-theory.pdf)
+
+- **作者：** 顾险峰、丘成桐
+- **版本信息：** 中文版，PDF 共 644 页。
+
 ### [A Course in Complex Analysis](/files/math-resources/zakeri-course-complex-analysis.pdf)
 
 - **作者：** Saeed Zakeri
