@@ -506,6 +506,71 @@ comments: false
 - **版本信息：** 2026 年秋；9 页
 - **内容概述：** 汇集几何与拓扑、代数、分析与微分方程方向的博士生资格考试题，包含同调、曲率、算子与方程等问题。
 
+## 数学藏书补充（2026 年 12 月）
+
+### 代数、范畴与数论
+
+- [Introduction to Commutative Algebra](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/atiyah-macdonald-introduction-to-commutative-algebra.pdf) · Atiyah & Macdonald · 137 页
+- [Elementary Number Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/burton-elementary-number-theory.pdf) · Burton · 451 页
+- [Abstract Algebra](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/dummit-foote-abstract-algebra.pdf) · Dummit & Foote · 947 页
+- [Insel, & Spence, Linear Algebra](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/friedberg-insel-spence-linear-algebra.pdf) · Friedberg · 614 页
+- [Number Theory Revealed: A Masterclass](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/granville-number-theory-revealed-a-masterclass.pdf) · Granville · 617 页
+- [Algebra（封面与目录）](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/lang-algebra.pdf) · Lang · 7 页
+- [Basic Category Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/leinster-basic-category-theory.pdf) · Leinster · 191 页
+- [Categories for the Working Mathematician](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/mac-lane-categories-for-the-working-mathematician.pdf) · Mac Lane · 320 页
+- [Number Fields](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/marcus-number-fields.pdf) · Marcus · 213 页
+- [Zuckerman, & Montgomery, An Introduction to the Theory of Numbers](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/niven-zuckerman-montgomery-an-introduction-to-the-theory-of-numbers.pdf) · Niven · 541 页
+- [Category Theory in Context](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/riehl-category-theory-in-context.pdf) · Riehl · 299 页
+- [A Friendly Introduction to Number Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/silverman-a-friendly-introduction-to-number-theory.pdf) · Silverman · 466 页
+
+### 分析与概率
+
+- [Understanding Analysis](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/abbott-understanding-analysis.pdf) · Abbott · 320 页
+- [Complex Analysis](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/bak-newman-complex-analysis.pdf) · Bak & Newman · 332 页
+- [Fundamentals of Probability with Stochastic Processes](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/ghahramani-fundamentals-of-probability-with-stochastic-processes.pdf) · Ghahramani · 672 页
+- [Introduction to Probability Models](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/ross-introduction-to-probability-models.pdf) · Ross · 801 页
+- [Elementary Analysis: The Theory of Calculus](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/ross-elementary-analysis-the-theory-of-calculus.pdf) · Ross · 416 页
+- [Principles of Mathematical Analysis](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/rudin-principles-of-mathematical-analysis.pdf) · Rudin · 351 页
+
+### 几何与拓扑
+
+- [Basic Topology](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/armstrong-basic-topology.pdf) · Armstrong · 260 页
+- [Differential Geometry of Curves and Surfaces](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/do-carmo-differential-geometry-of-curves-and-surfaces.pdf) · do Carmo · 529 页
+- [Algebraic Geometry](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/hartshorne-algebraic-geometry.pdf) · Hartshorne · 511 页
+- [Knotted Surfaces in 4-Manifolds and Their Diagrams](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/hughes-knotted-surfaces-in-4-manifolds-and-their-diagrams.pdf) · Hughes · 41 页
+- [Introduction to Smooth Manifolds](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/lee-introduction-to-smooth-manifolds.pdf) · Lee · 723 页
+- [Introduction to Symplectic Topology](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/mcduff-salamon-introduction-to-symplectic-topology.pdf) · McDuff & Salamon · 637 页
+- [Elementary Differential Geometry](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/pressley-elementary-differential-geometry.pdf) · Pressley · 468 页
+- [Bakshi, Ibarra, Montoya-Vega, & Weeks, Lectures in Knot Theory: An Exploration of Contemporary Topics](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/przytycki-bakshi-ibarra-montoya-vega-weeks-lectures-in-knot-theory-an-exploration-of-contemporary-topics.pdf) · Przytycki · 525 页
+- [Foundations of Hyperbolic Manifolds](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/ratcliffe-foundations-of-hyperbolic-manifolds.pdf) · Ratcliffe · 812 页
+- [Counterexamples in Topology](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/steen-seebach-counterexamples-in-topology.pdf) · Steen & Seebach · 249 页
+
+### 图论与分形几何
+
+- [Spectra of Graphs](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/brouwer-haemers-spectra-of-graphs.pdf) · Brouwer & Haemers · 254 页
+- [Graph Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/diestel-graph-theory.pdf) · Diestel · 448 页
+- [Measure, Topology, and Fractal Geometry](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/edgar-measure-topology-and-fractal-geometry.pdf) · Edgar · 293 页
+- [Fractal Geometry: Mathematical Foundations and Applications](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/falconer-fractal-geometry-mathematical-foundations-and-applications.pdf) · Falconer · 367 页
+- [Fractal Geometry, Complex Dimensions, and Zeta Functions: Geometry and Spectra of Fractal Strings](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/lapidus-van-frankenhuijsen-fractal-geometry-complex-dimensions-and-zeta-functions-geometry-and-spectra-of-fractal-strings.pdf) · Lapidus & van Frankenhuijsen · 583 页
+- [Lectures on Fractal Geometry and Dynamical Systems](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/pesin-climenhaga-lectures-on-fractal-geometry-and-dynamical-systems.pdf) · Pesin & Climenhaga · 334 页
+- [Spectral and Algebraic Graph Theory（2025 年 4 月草稿）](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/spielman-spectral-and-algebraic-graph-theory-2025-4.pdf) · Spielman · 400 页
+- [Introduction to Graph Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/west-introduction-to-graph-theory.pdf) · West · 871 页
+- [Introduction to Graph Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/wilson-introduction-to-graph-theory.pdf) · Wilson · 180 页
+
+### 逻辑、集合论与计算理论
+
+- [A Mathematical Introduction to Logic](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/enderton-a-mathematical-introduction-to-logic.pdf) · Enderton · 330 页
+- [Elements of Set Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/enderton-elements-of-set-theory.pdf) · Enderton · 289 页
+- [Naive Set Theory](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/halmos-naive-set-theory.pdf) · Halmos · 112 页
+- [Introduction to the Theory of Computation](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/sipser-introduction-to-the-theory-of-computation.pdf) · Sipser · 482 页
+- [How to Prove It: A Structured Approach](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/velleman-how-to-prove-it-a-structured-approach.pdf) · Velleman · 398 页
+
+### 数学史
+
+- [Gödel, Escher, Bach: An Eternal Golden Braid](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/hofstadter-godel-escher-bach-an-eternal-golden-braid.pdf) · Hofstadter · 821 页
+- [Remarkable Mathematicians: From Euler to von Neumann](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/james-remarkable-mathematicians-from-euler-to-von-neumann.pdf) · James · 456 页
+- [Mathematics and Its History](https://github.com/TXJ2006/TXJ2006.github.io/releases/download/math-books-2026-12-08/stillwell-mathematics-and-its-history.pdf) · Stillwell · 672 页
+
 ## 资料说明
 
 资料目录会继续扩充。后续上传的 PDF 将沿用“书名、作者、版本、页数、内容概述、许可或版权说明、直接链接”的格式，并按分析、代数、几何与拓扑、逻辑和其他方向归档。
