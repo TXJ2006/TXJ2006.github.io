@@ -94,6 +94,7 @@ comments: false
 
 - **作者：** 顾险峰、丘成桐
 - **版本信息：** 中文版，PDF 共 644 页。
+- **另一版本：** [ElegantBook 校样（PDF，670 页）](/files/math-resources/gu-yau-computational-conformal-geometry-elegantbook-proof.pdf)
 
 ### [A Course in Complex Analysis](/files/math-resources/zakeri-course-complex-analysis.pdf)
 
