@@ -71,6 +71,21 @@ html.editorial body{background:var(--paper);color:var(--ink);font:16px/1.65 var(
 .editorial .post-body .space-box{background:var(--surface);border-color:var(--line)}
 .editorial .post-body .MathJax{color:inherit}
 .editorial .post-body .MathJax_Display{font-size:105%}
+.editorial .post-block:has(.manuscript-list) .post-title{text-wrap:balance;letter-spacing:0}
+.editorial .manuscript-list{border-bottom:1px solid var(--line)}
+.editorial .manuscript-entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}
+.editorial .post-body .manuscript-entry h2{margin:0;font:400 24px/1.4 var(--display);letter-spacing:0}
+.editorial .manuscript-entry h2 a{color:var(--ink);text-decoration:none}
+.editorial .manuscript-entry h2 a:hover,.editorial .manuscript-entry h2 a:focus-visible{color:var(--accent);text-decoration:underline}
+.editorial .manuscript-entry h2 i{font-size:14px;color:var(--accent)}
+.editorial .manuscript-entry p{margin:0;color:var(--muted);font:14px/1.65 var(--sans)}
+.editorial .manuscript-entry .manuscript-pdf{grid-area:1/2/3/3;display:inline-flex;align-items:center;gap:7px;min-height:44px;font:15px var(--sans);text-decoration:none}
+.editorial .manuscript-entry .manuscript-pdf:hover{text-decoration:underline}
+@media(max-width:640px){
+  .editorial .manuscript-entry{grid-template-columns:minmax(0,1fr);padding:18px 0;gap:6px}
+  .editorial .post-body .manuscript-entry h2{font-size:21px}
+  .editorial .manuscript-entry .manuscript-pdf{grid-area:auto;justify-self:start}
+}
 .editorial .reading-toc{position:sticky;top:35px;max-height:calc(100dvh - 70px);overflow:auto;color:var(--muted);font:12px/1.8 var(--sans);padding:8px 0 0 22px;border-left:1px solid var(--line);scrollbar-width:thin}
 .editorial .reading-toc summary{cursor:pointer;font-size:13px;color:var(--ink);margin:0 0 18px;list-style:none}
 .editorial .reading-toc ol{list-style:none;margin:0;padding:0}

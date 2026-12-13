@@ -1,5 +1,6 @@
 ---
 title: "xujiang的研究论文与成果（未提交期刊）"
+layout: page
 date: 2026-10-17 09:00:00
 categories:
   - Research
@@ -7,24 +8,15 @@ tags:
   - Algebraic Topology
   - Group Homology
   - Finite Geometry
-mathjax: true
+mathjax: false
 toc: false
 comments: false
 ---
 
-## Integral Homology under Singer–Frobenius Actions
-
-This writing sample studies the integral first homology of the point–line
-incidence graph of the projective plane $\mathrm{PG}(2,q)$ under its
-Singer–Frobenius action. The calculation compares homology coinvariants
-with the ordinary homology of the quotient graph. An explicit integral
-cycle basis reduces the family calculation to a finite-index inclusion of
-lattices; Smith normal form then records the torsion and the failure of an
-equivariant integral splitting.
-
-The case $q=4$ is the first example in which invariant cycles occur while
-the comparison map remains non-primitive. The final section gives a
-composite-rank obstruction to a prime-to-rank vanishing statement by using
-the fixed subbuilding of a Sylow subgroup.
-
-[Download the PDF writing sample](/files/writing-sample/integral-homology-singer-frobenius.pdf)
+<div class="manuscript-list">
+  <article class="manuscript-entry" lang="en">
+    <h2 id="Integral-Homology-under-Singer–Frobenius-Actions"><a href="/research/singer-frobenius/" target="_blank" rel="noopener" title="Open in a new tab">Integral Homology under Singer–Frobenius Actions&nbsp;<i class="fa fa-external-link" aria-hidden="true"></i></a></h2>
+    <p>Algebraic Topology · Group Homology · Finite Geometry</p>
+    <a class="manuscript-pdf" href="/files/writing-sample/integral-homology-singer-frobenius.pdf" target="_blank" rel="noopener" aria-label="PDF: Integral Homology under Singer–Frobenius Actions"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a>
+  </article>
+</div>

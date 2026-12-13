@@ -22,6 +22,10 @@ hexo.extend.helper.register('editorial_featured',function(){return series;});
 hexo.extend.generator.register('editorial-search',function(locals){
   const items=catalog(locals);
   for(const p of locals.pages.toArray()){
+    if(p.manuscript === true){
+      items.push({title:p.title,url:pageUrl(p.path),category:'研究论文',content:plain(p.content).slice(0,9000)});
+      continue;
+    }
     if(!/^(about|research|publications|cv|math-resources|math-qual-exams|courses\/(gilbert-linear-algebra|mit-18-700|mit-18-703))\/index\.html$/.test(p.path.replace(/^\/+/,'')))continue;
     items.push({title:p.title,url:pageUrl(p.path),category:'资料与课程',content:plain(p.content).slice(0,30000)});
   }
