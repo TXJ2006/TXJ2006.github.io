@@ -12,14 +12,8 @@
     <img src="/images/youyu-chitang-source.jpg" alt="You Yu and Chi Tang reading together" width="240" height="240">
   </header>
   <section class="folio-research" aria-labelledby="research-heading">
-    <h2 id="research-heading">Algebraic topology</h2>
-    <ul>
-      <li>Torsion in the integral homology of configuration spaces</li>
-      <li>Monodromy obstructions and the Wang exact sequence for mapping tori</li>
-      <li>SL₂(ℤ)-equivariant homology</li>
-      <li>Bockstein operations in homological algebra</li>
-      <li>Computational algebraic topology and formal proof in Lean</li>
-    </ul>
+    <h2 id="research-heading">Research interests</h2>
+    <p>I am especially drawn to algebraic topology. I love exploring how ideas from different fields can help me see the same problem in new ways.</p>
   </section>
 </article>
 {% endblock %}
