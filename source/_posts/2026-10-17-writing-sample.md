@@ -1,5 +1,5 @@
 ---
-title: "Writing Sample"
+title: "xujiang的研究论文与成果（未提交期刊）"
 date: 2026-10-17 09:00:00
 categories:
   - Research
