@@ -1,22 +1,22 @@
 (() => {
-  const video = document.querySelector('.film video');
-  const start = document.querySelector('.film-start');
-  const fallback = document.querySelector('.film-fallback');
-  video.controls = false;
-  start.hidden = false;
-  function play(at) {
-    start.hidden = true;
-    video.controls = true;
-    video.currentTime = at;
-    video.play().catch(() => { fallback.hidden = !video.error; });
-    video.focus({preventScroll:true});
-  }
-  start.addEventListener('click', () => play(0));
-  for (const excerpt of document.querySelectorAll('.journal-line[data-time]')) {
-    excerpt.addEventListener('click', () => {
-      play(Number(excerpt.dataset.time));
-      video.scrollIntoView({block:'center', behavior:'instant'});
+  const films = document.querySelectorAll('.film-essay');
+  for (const film of films) {
+    const video = film.querySelector('video');
+    const start = film.querySelector('.film-start');
+    const fallback = film.querySelector('.film-fallback');
+    video.controls = false;
+    start.hidden = false;
+    start.addEventListener('click', () => {
+      start.hidden = true;
+      video.controls = true;
+      video.play().catch(() => { fallback.hidden = false; });
+      video.focus({preventScroll: true});
     });
+    video.addEventListener('play', () => {
+      for (const other of films) {
+        if (other !== film) other.querySelector('video').pause();
+      }
+    });
+    video.addEventListener('error', () => { fallback.hidden = false; });
   }
-  video.addEventListener('error', () => { fallback.hidden = false; });
 })();

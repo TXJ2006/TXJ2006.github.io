@@ -2,17 +2,10 @@
 const {stripHTML} = require('hexo-util');
 function plain(value) { return stripHTML(String(value || '')).replace(/\s+/g, ' ').trim(); }
 function pageUrl(path) { return '/' + String(path).replace(/^\/+/, '').replace(/index\.html$/, ''); }
-function personalWriting(posts) {
-  return posts.toArray().filter(p => p.personal_writing === true)
-    .sort((a, b) => b.date - a.date)
-    .map(p => ({title:p.title, url:pageUrl(p.path), category:'个人写作', content:plain(p.content).slice(0,9000)}));
-}
-hexo.extend.helper.register('personal_writing', function() { return personalWriting(this.site.posts); });
 hexo.extend.generator.register('editorial-search',function(locals){
-  const items = [
-    {title:'How I Want to Do Mathematics in the Age of AI', url:'/blog/', category:'影像随笔', content:'数学与 AI 个人写作 猜想的自由，证明的责任'},
-    ...personalWriting(locals.posts)
-  ];
+  const items = locals.data.films.map(film => ({
+    title:film.title, url:'/blog/#' + film.id, category:'视频', content:film.keywords
+  }));
   for (const post of locals.posts.toArray()) {
     if (post.slug === '2026-10-17-writing-sample' || /-basic-mathematics-|-supplement-/.test(post.slug)) {
       items.push({title:post.title, url:pageUrl(post.path), category:post.slug === '2026-10-17-writing-sample' ? '研究论文' : '原创讲义', content:plain(post.content).slice(0,2000)});
