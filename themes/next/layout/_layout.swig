@@ -9,7 +9,8 @@
   {{ partial('_partials/head/head.swig', {}, {cache: theme.cache.enable}) }}
   {% include '_partials/head/head-unique.swig' %}
   <title>{% block title %}{% endblock %}</title>
-  <link rel="stylesheet" href="/css/editorial.css?v=3">
+  <link rel="stylesheet" href="/css/editorial.css?v=4">
+  {% block section_styles %}{% endblock %}
   <script>try{var t=localStorage.getItem('blog-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head>
 <body itemscope itemtype="https://schema.org/WebPage" class="editorial-site">
@@ -20,7 +21,7 @@
     <button class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
     <nav id="primary-navigation" class="primary-navigation" aria-label="Main navigation">
       <a href="/">Home</a><a href="/about/">About</a><a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/cv/">CV</a><a href="/blog/">Blog</a>
-      <details class="more-navigation"><summary>Resources</summary><div><a href="/math-resources/">Math Resources</a><a href="/courses/gilbert-linear-algebra/">Gilbert Strang’s Linear Algebra</a><a href="/courses/mit-18-703/">Modern Algebra</a><a href="/courses/mit-18-700/">MIT 18.700</a><a href="/math-qual-exams/">Qualifying Exams</a><a href="/categories/">Categories</a><a href="/tags/">Tags</a><a href="/archives/">Archives</a></div></details>
+      <a href="/math-resources/">Library</a>
     </nav>
     <div class="header-actions"><button class="theme-toggle" aria-label="Switch to dark mode">Dark</button><button class="search-toggle">Search</button></div>
   </header>
@@ -30,7 +31,7 @@
   </div></main>
   <footer class="editorial-footer">
     <a class="footer-wordmark" href="/">Xujiang Tang</a>
-    <div class="footer-links"><a href="/about/">About</a><a href="/math-resources/">Math Resources</a><a href="/math-qual-exams/">Qualifying Exams</a><a href="/archives/">Archives</a><a href="https://github.com/TXJ2006">GitHub</a><a href="/atom.xml">RSS</a></div>
+    <div class="footer-links"><a href="/math-resources/">Library</a><a href="/categories/">Categories</a><a href="/tags/">Tags</a><a href="/archives/">Archives</a><a href="https://github.com/TXJ2006">GitHub</a><a href="/atom.xml">RSS</a></div>
     <p class="copyright">© {{ date(Date.now(), 'YYYY') }} Xujiang Tang</p>
     {% block footer %}{% endblock %}
   </footer>
@@ -43,6 +44,6 @@
 <script src="{{ url_for(theme.vendors._internal) }}/jquery/index.js?v=2.1.3"></script>
 <script src="{{ url_for(theme.js) }}/utils.js?v={{ version }}"></script>
 {% include '_third-party/math/index.swig' %}
-<script src="/js/editorial.js?v=2" defer></script>
+<script src="/js/editorial.js?v=3" defer></script>
 </body>
 </html>

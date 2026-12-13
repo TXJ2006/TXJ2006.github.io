@@ -21,6 +21,7 @@
   function closeSearch(){dialog.hidden=true;document.body.style.overflow='';document.querySelector('.search-toggle').focus();}
   document.querySelector('.search-toggle').addEventListener('click',()=>{dialog.hidden=false;document.body.style.overflow='hidden';closeMenu();input.focus();});
   document.querySelector('.search-close').addEventListener('click',closeSearch);
+  results.addEventListener('click',e=>{if(e.target.closest('a'))closeSearch();});
   dialog.addEventListener('pointerdown',e=>{if(e.target===dialog)closeSearch();});
   dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeSearch();}if(e.key==='Tab'){const focusable=[...dialog.querySelectorAll('button,input,a[href]')];const first=focusable[0],last=focusable[focusable.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
   document.querySelector('.site-search-form').addEventListener('submit',e=>e.preventDefault());

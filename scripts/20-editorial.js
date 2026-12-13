@@ -2,34 +2,36 @@
 const {stripHTML} = require('hexo-util');
 function plain(value) { return stripHTML(String(value || '')).replace(/\s+/g, ' ').trim(); }
 function pageUrl(path) { return '/' + String(path).replace(/^\/+/, '').replace(/index\.html$/, ''); }
-const series = [
-  {title:'基础数学系列',url:'/series/mathematics/',summary:'代数学、分析学、几何与拓扑：按学科与册次组织的系统讲义。',image:'geometry'},
-  {title:'分析学补充专题',url:'/series/analysis/',summary:'测度、Lebesgue 积分、Lp 空间、弱导数与 Sobolev 空间。',image:'analysis'},
-  {title:'吉尔伯特线性代数 · 读书笔记',url:'/courses/gilbert-linear-algebra/notes/',summary:'课程阅读与习题讨论。各讲独立整理，在课程目录中阅读。',image:'linear'}
-].map(p => Object.assign({category:'专题系列',content:p.summary},p));
-function catalog(locals) {
-  // Deliberately curate series entry points. Individual lessons and private notes
-  // do not enter the blog feed or global search index.
-  const posts = locals.posts.toArray().filter(p=>/推荐|入门书籍/.test(p.title) || p.slug === '2026-10-17-writing-sample').map(p=>({
-    title:p.title,url:pageUrl(p.path),summary:plain(p.description||p.excerpt||p.content).slice(0,105),
-    category:/推荐|入门书籍/.test(p.title)?'书籍推荐':'研究笔记',date:p.date,
-    image:/图论/.test(p.title)?'topology':'algebra',content:plain(p.content).slice(0,9000)
-  })).sort((a,b)=>new Date(b.date)-new Date(a.date));
-  return series.concat(posts);
+function personalWriting(posts) {
+  return posts.toArray().filter(p => p.personal_writing === true)
+    .sort((a, b) => b.date - a.date)
+    .map(p => ({title:p.title, url:pageUrl(p.path), category:'个人写作', content:plain(p.content).slice(0,9000)}));
 }
-hexo.extend.helper.register('editorial_catalog',function(){return catalog(this.site);});
-hexo.extend.helper.register('editorial_featured',function(){return series;});
+hexo.extend.helper.register('personal_writing', function() { return personalWriting(this.site.posts); });
 hexo.extend.generator.register('editorial-search',function(locals){
-  const items=catalog(locals);
+  const items = [
+    {title:'How I Want to Do Mathematics in the Age of AI', url:'/blog/', category:'影像随笔', content:'数学与 AI 个人写作 猜想的自由，证明的责任'},
+    ...personalWriting(locals.posts)
+  ];
+  for (const post of locals.posts.toArray()) {
+    if (post.slug === '2026-10-17-writing-sample' || /-basic-mathematics-|-supplement-/.test(post.slug)) {
+      items.push({title:post.title, url:pageUrl(post.path), category:post.slug === '2026-10-17-writing-sample' ? '研究论文' : '原创讲义', content:plain(post.content).slice(0,2000)});
+    }
+  }
+  for (const book of locals.data.library.entries) {
+    items.push({title:book.title, url:'/math-resources/#' + encodeURIComponent(book.id),
+      category:book.kind + ' · ' + book.author,
+      content:[book.author,book.subject,book.language,book.edition,book.description].join(' ')});
+  }
   for(const p of locals.pages.toArray()){
     if(p.manuscript === true){
       items.push({title:p.title,url:pageUrl(p.path),category:'研究论文',content:plain(p.content).slice(0,9000)});
       continue;
     }
-    if(!/^(about|research|publications|cv|math-resources|math-qual-exams|courses\/(gilbert-linear-algebra|mit-18-700|mit-18-703))\/index\.html$/.test(p.path.replace(/^\/+/,'')))continue;
-    items.push({title:p.title,url:pageUrl(p.path),category:'资料与课程',content:plain(p.content).slice(0,30000)});
+    if(!/^(about|research|publications|cv|math-resources|math-qual-exams|series\/(analysis|mathematics))\/index\.html$/.test(p.path.replace(/^\/+/,'')))continue;
+    items.push({title:p.title,url:pageUrl(p.path),category:'Xujiang Tang',content:plain(p.content).slice(0,30000)});
   }
-  return {path:'editorial-search.json',data:JSON.stringify(items.map(p=>({title:p.title,url:p.url,category:p.category,content:p.content})))};
+  return {path:'editorial-search.json',data:JSON.stringify(items)};
 });
 // Preserve legacy paginated index URLs after moving the blog to /blog/.
 hexo.extend.generator.register('legacy-blog-pagination',function(locals){
