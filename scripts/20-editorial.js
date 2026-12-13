@@ -4,7 +4,7 @@ function plain(value) { return stripHTML(String(value || '')).replace(/\s+/g, ' 
 function pageUrl(path) { return '/' + String(path).replace(/^\/+/, '').replace(/index\.html$/, ''); }
 const series = [
   {title:'基础数学系列',url:'/series/mathematics/',summary:'代数学、分析学、几何与拓扑：按学科与册次组织的系统讲义。',image:'geometry'},
-  {title:'Reading Hatcher',url:'/series/hatcher/',summary:'从同伦、胞腔复形到基本群，沿着 Hatcher 的教材阅读与思考。',image:'topology'},
+  {title:'xujiang的研究论文与成果（未提交期刊）',url:'/series/research-manuscripts/',summary:'尚未向期刊投稿的研究手稿与成果。',image:'topology'},
   {title:'分析学补充专题',url:'/series/analysis/',summary:'测度、Lebesgue 积分、Lp 空间、弱导数与 Sobolev 空间。',image:'analysis'},
   {title:'吉尔伯特线性代数 · 读书笔记',url:'/courses/gilbert-linear-algebra/notes/',summary:'课程阅读与习题讨论。各讲独立整理，在课程目录中阅读。',image:'linear'}
 ].map(p => Object.assign({category:'专题系列',content:p.summary},p));
