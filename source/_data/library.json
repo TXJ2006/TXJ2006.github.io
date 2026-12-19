@@ -271,6 +271,18 @@
       "legacy": "分析与多元微积分（新增）"
     },
     {
+      "id": "tao-analysis-i-zh",
+      "kind": "Books",
+      "subject": "分析学",
+      "title": "分析 I（Analysis I 中文译本）",
+      "author": "Terence Tao（陶哲轩）",
+      "language": "中文",
+      "edition": "第四版；264 页",
+      "url": "/files/math-resources/tao-analysis-i-zh.pdf",
+      "description": "实分析入门教材。从自然数和集合论出发，逐步构造整数、有理数和实数，再讨论数列极限、无穷级数、连续性、微分与 Riemann 积分。各节配有证明练习。",
+      "legacy": "分析与多元微积分（新增）"
+    },
+    {
       "id": "Analysis-II",
       "kind": "Books",
       "subject": "分析学",
